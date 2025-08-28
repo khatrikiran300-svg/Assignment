@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link rel="stylesheet" href="section_style.css">
+</head>
+<body>
+    <header><h1>HTML</h1></header>
+    <main>
+        <button id="show-info">Show Details</button>
+        <div id="info-container" class="hidden">
+            <h2>What is HTML?</h2>
+            <p>HTML is the standard markup language for creating Web pages.</p>
+            <ul>
+                <li>HTML stands for Hyper Text Markup Language</li>
+                <li>HTML is the standard markup language for creating Web pages</li>
+                <li>HTML describes the structure of a Web page</li>
+                <li>HTML consists of a series of elements</li>
+                <li>HTML elements tell the browser how to display the content</li>
+            </ul>
+            <h3>A Simple HTML Document Example</h3>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;My First Heading&lt;/h1&gt;
+&lt;p&gt;My first paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            <h3>Example Explained</h3>
+            <ul>
+                <li>The <code>&lt;!DOCTYPE html&gt;</code> declaration defines this as an HTML5 document.</li>
+                <li>The <code>&lt;html&gt;</code> element is the root element of an HTML page.</li>
+                <li>The <code>&lt;head&gt;</code> element contains meta information about the page.</li>
+                <li>The <code>&lt;body&gt;</code> element defines the document's body and contains all visible contents.</li>
+            </ul>
+            <h3>What is an HTML Element?</h3>
+            <p>An HTML element is defined by a start tag, some content, and an end tag: <code>&lt;tagname&gt;Content goes here...&lt;/tagname&gt;</code></p>
+            <table>
+                <tr><th>Start tag</th><th>Element content</th><th>End tag</th></tr>
+                <tr><td>&lt;h1&gt;</td><td>My First Heading</td><td>&lt;/h1&gt;</td></tr>
+                <tr><td>&lt;p&gt;</td><td>My first paragraph.</td><td>&lt;/p&gt;</td></tr>
+                <tr><td>&lt;br&gt;</td><td><em>none</em></td><td><em>none</em></td></tr>
+            </table>
+            <p><strong>Note:</strong> Some HTML elements have no content (like the &lt;br&gt; element). These are called empty elements and do not have an end tag!</p>
+        </div>
+        <a href="index.html" class="back-link">Back to Home</a>
+    </main>
+    <script src="section_script.js"></script>
+</body>
+</html>

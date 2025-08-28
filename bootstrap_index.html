@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Framework</title>
+    <!-- We link Bootstrap here to ensure any Bootstrap-styled examples render correctly -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="section_style.css">
+</head>
+<body>
+    <header><h1>Bootstrap Framework</h1></header>
+    <main>
+        <button id="show-info">Show Details</button>
+        <div id="info-container" class="hidden">
+            
+            <h2>Introduction to Bootstrap</h2>
+            <p>Bootstrap is a popular open-source front-end framework used to build responsive, mobile-first websites quickly. It was originally developed by Twitter engineers.</p>
+            <p>It provides ready-made CSS styles, JavaScript components, and responsive grid layouts, so developers don’t have to write everything from scratch.</p>
+
+            <h3> How Bootstrap Works</h3>
+            <ul>
+                <li><strong>Grid System</strong> – Uses a 12-column grid for layout (flexbox-based).</li>
+                <li><strong>Predefined CSS Classes</strong> – Example: <code>btn btn-primary</code>, <code>text-center</code>.</li>
+                <li><strong>Responsive Design</strong> – Automatically adjusts for mobiles, tablets, and desktops.</li>
+                <li><strong>JavaScript Plugins</strong> – Ready-to-use components like modals, carousels, dropdowns, tooltips, etc.</li>
+                <li><strong>Customization</strong> – Developers can override default styles with their own CSS.</li>
+            </ul>
+            <p>To use Bootstrap, just link the Bootstrap CSS & JS files via CDN or download them.</p>
+
+            <h3>Advantages of Bootstrap</h3>
+            <ul>
+                <li> Fast development (ready-made classes & components).</li>
+                <li> Responsive by default (works on all devices).</li>
+                <li> Consistent design (prebuilt styling).</li>
+                <li> Cross-browser compatibility (works well in all modern browsers).</li>
+                <li> Large community & documentation (lots of support).</li>
+            </ul>
+
+            <h3> Disadvantages of Bootstrap</h3>
+            <ul>
+                <li>Code bloat (lots of unused CSS/JS if you only need a few components).</li>
+                <li>Generic look (websites can look similar if not customized).</li>
+                <li>Learning curve (understanding grid system and classes may take time).</li>
+                <li>Performance issues (heavy files compared to custom CSS).</li>
+            </ul>
+
+            <h3>Example: Simple Bootstrap Page</h3>
+            <p>The following code creates a simple responsive page using Bootstrap's grid, text, and button classes.</p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;Bootstrap Example&lt;/title&gt;
+  &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class="container text-center mt-5"&gt;
+  &lt;h1 class="text-primary"&gt;Welcome to Bootstrap&lt;/h1&gt;
+  &lt;p class="lead"&gt;This page is built using Bootstrap’s grid and components.&lt;/p&gt;
+  
+  &lt;!-- Grid Example --&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-md-4 bg-light p-3 border"&gt;Column 1&lt;/div&gt;
+    &lt;div class="col-md-4 bg-secondary text-white p-3 border"&gt;Column 2&lt;/div&gt;
+    &lt;div class="col-md-4 bg-light p-3 border"&gt;Column 3&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Button Example --&gt;
+  &lt;button class="btn btn-success mt-3"&gt;Click Me&lt;/button&gt;
+&lt;/div&gt;
+
+&lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        </div>
+        <a href="index.html" class="back-link">Back to Home</a>
+    </main>
+    <script src="section_script.js"></script>
+</body>
+</html>
